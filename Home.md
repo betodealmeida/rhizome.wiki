@@ -9,7 +9,7 @@ In the web UI she can write posts. Posts have:
 
 The data is stored locally. Each post has a UUID (1?) and is encrypted with a [HKDF](https://cryptography.io/en/latest/hazmat/primitives/key-derivation-functions/#hkdf) key derived from Alice's secret key using its UUID as the info.
 
-Alice gives Bob her public key. Bob sends Alice a friend request (using the gossip protocol?), and she accepts. Alice chooses an expiration date for Bob's token, say 1 week. She generates him a [macaroon](https://github.com/ecordell/pymacaroons) with 2 caveats:
+Alice gives Bob her public key. Bob sends Alice a friend request (using the gossip protocol? or [aioice](https://github.com/jlaine/aioice)), and she accepts. Alice chooses an expiration date for Bob's token, say 1 week. She generates him a [macaroon](https://github.com/ecordell/pymacaroons) with 2 caveats:
 
 ```
 id = bob_public_key
